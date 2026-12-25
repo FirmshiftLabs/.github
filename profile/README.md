@@ -9,6 +9,7 @@ Controller firmware tooling and open-source Xbox 360 homebrew by **Karlliyon**.
 - **[Firmshift](https://github.com/FirmshiftLabs/Firmshift)** (GameSir G7 Pro & T7 Pro): Windows firmware and configuration utility (free wireless Xbox mode, free Xbox 360 dongle mode, stock restore, Dock RGB LEDs, Controller Studio, and `G7Pair` 2.4G re-pairing).
 
 ## Official Links
-- **YouTube (guides & hardware tests):** https://www.youtube.com/@Karlliyon1
+- **Website & Licenses:** https://firmshiftlabs.com
 - **Firmshift Downloads (G7 Pro & T7 Pro):** https://github.com/FirmshiftLabs/Firmshift/releases/latest
-- **Discord Support:** `karlliyon`
+- **YouTube (guides & hardware tests):** https://www.youtube.com/@Karlliyon1
+- **Support:** `support@firmshiftlabs.com` | Discord `karlliyon`
