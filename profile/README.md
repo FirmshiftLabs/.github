@@ -10,5 +10,5 @@ Controller firmware tooling and open-source Xbox 360 homebrew by **Karlliyon**.
 
 ## Official Links
 - **YouTube (guides & hardware tests):** https://www.youtube.com/@Karlliyon1
-- **Firmshift Downloads (G7 Pro, T7 Pro & G7Pair):** https://github.com/FirmshiftLabs/Firmshift/releases/latest
+- **Firmshift Downloads (G7 Pro & T7 Pro):** https://github.com/FirmshiftLabs/Firmshift/releases/latest
 - **Discord Support:** `karlliyon`
